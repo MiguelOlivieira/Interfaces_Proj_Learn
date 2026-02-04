@@ -1,0 +1,14 @@
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\bin\Debug\net9.0\Interface_M3.exe
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\bin\Debug\net9.0\Interface_M3.deps.json
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\bin\Debug\net9.0\Interface_M3.runtimeconfig.json
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\bin\Debug\net9.0\Interface_M3.dll
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\bin\Debug\net9.0\Interface_M3.pdb
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\Interface_M3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\Interface_M3.AssemblyInfoInputs.cache
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\Interface_M3.AssemblyInfo.cs
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\Interface_M3.csproj.CoreCompileInputs.cache
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\Interface_M3.dll
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\refint\Interface_M3.dll
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\Interface_M3.pdb
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\Interface_M3.genruntimeconfig.cache
+C:\Users\miguel.oliveira\Desktop\Treinamento-T4I\CSharp\treinamento\oop_challenge\Interfaces_M3\Starter\obj\Debug\net9.0\ref\Interface_M3.dll
